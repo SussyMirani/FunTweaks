@@ -9,7 +9,7 @@
    "author": "SussyMirani",
    "description": "Camera Control press/hold actions and experimental touch sensor scroll for SpringBoard, with volume and sensor diagnostics.",
    "section": "Hardware Buttons",
-   "file": "packages/com.sussymirani.cameraaction-1.0-beta.4.json",
+   "file": "tweaks/CameraAction/tweak.json",
    "sha256": "d4a352842e07a1c3dd096f0e2c688306bb3100c43b1f007a652fa651142b8b14"
   }
  ]
