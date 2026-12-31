@@ -1,0 +1,17 @@
+{
+ "name": "Mirani's Repo",
+ "description": "CameraControl",
+ "packages": [
+  {
+   "id": "com.sussymirani.cameraaction",
+   "name": "Camera Action",
+   "version": "1.0.0",
+   "author": "SussyMirani",
+   "description": "Camera Control press/hold actions and experimental touch sensor scroll for SpringBoard, with volume and sensor diagnostics.",
+   "section": "Hardware Buttons",
+   "file": "tweaks/CameraAction/tweak.json",
+   "sha256": "9162172d1a854b10d8229a580f01ced0bc44b80314e50b7d376012d2371ce4bd"
+  }
+ ],
+ "icon": "icon.png"
+}
