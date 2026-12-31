@@ -10,7 +10,7 @@
    "description": "Camera Control press/hold actions and experimental touch sensor scroll for SpringBoard, with volume and sensor diagnostics.",
    "section": "Hardware Buttons",
    "file": "tweaks/CameraAction/tweak.json",
-   "sha256": "c7a97dca365b0ea26e5260b4d76f9c00f1c4b6ae73065b535ccac9c5883a5409"
+   "sha256": "1c25adcc5cba7fb8d54c67776681197bdc1df3f1666e13d63ec5d23be59945da"
   }
  ]
 }
