@@ -8,7 +8,7 @@
  "prefs": [
   {
    "key": "action",
-   "title": "Camera Control Action",
+   "title": "Camera Control Action!",
    "kind": "choice",
    "default": "Flashlight",
    "options": [
